@@ -12,23 +12,23 @@ class Asroutes < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/RouteObjects/asroutes/releases/download/0.3.0/asroutes-0.3.0-darwin-aarch64.tar.gz"
-      sha256 "352c0d677cec491e2a649845513f310ab9e54b20aa30e7c14ff54e428bfe9313"
+      url "https://github.com/RouteObjects/asroutes/releases/download/0.4.0/asroutes-0.4.0-darwin-aarch64.tar.gz"
+      sha256 "391d8d2d332836bcce926daa79b9822355e3981fb1882e5c2dcf32a315486062"
     end
     on_intel do
-      url "https://github.com/RouteObjects/asroutes/releases/download/0.3.0/asroutes-0.3.0-darwin-x86_64.tar.gz"
-      sha256 "fcd9121c920c4a986cb360db7c53f4cc64128ffc7532455db17b233cc99c7025"
+      url "https://github.com/RouteObjects/asroutes/releases/download/0.4.0/asroutes-0.4.0-darwin-x86_64.tar.gz"
+      sha256 "2646ff23814df1dbee45bdae63c6cf00744f4b3643e50bcb372ca9da0355f964"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/RouteObjects/asroutes/releases/download/0.3.0/asroutes-0.3.0-linux-aarch64.tar.gz"
-      sha256 "f1bc783a5a4394bcd4c0729890769ef6f39d0aa415404b60b4ee80657e305966"
+      url "https://github.com/RouteObjects/asroutes/releases/download/0.4.0/asroutes-0.4.0-linux-aarch64.tar.gz"
+      sha256 "20eb3fdae352ad84752d5852f45f9e35ecd4175d7979eff53df62422bfb7b2c1"
     end
     on_intel do
-      url "https://github.com/RouteObjects/asroutes/releases/download/0.3.0/asroutes-0.3.0-linux-x86_64.tar.gz"
-      sha256 "11b2a9d590dd52050b4a1d0b5c57241130a9d1a61f5ed8117bd8f6da9d52e0ea"
+      url "https://github.com/RouteObjects/asroutes/releases/download/0.4.0/asroutes-0.4.0-linux-x86_64.tar.gz"
+      sha256 "c8c6a286a8fd300d1dd7c2c8658bf36bc7e83ba1d66ef2b842a2ffd0500a00e9"
     end
   end
 
