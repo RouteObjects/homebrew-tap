@@ -14,4 +14,5 @@ brew install RouteObjects/tap/cidrmerge
 brew install RouteObjects/tap/cidrwalk
 brew install RouteObjects/tap/irrresolve
 brew install RouteObjects/tap/prefixlist
+brew install RouteObjects/tap/routefilter
 ```
